@@ -1,5 +1,5 @@
 import React from 'react';
-import { X, ExternalLink, ShieldAlert, Cpu, CheckCircle2 } from 'lucide-react';
+import { X, ExternalLink, ShieldAlert, Cpu, CheckCircle2, Zap } from 'lucide-react';
 import type { Project } from '../types';
 
 interface ProjectDetailModalProps {
@@ -138,25 +138,26 @@ export const ProjectDetailModal: React.FC<ProjectDetailModalProps> = ({
             >
               Close
             </button>
-            {project.releaseUrl && (
-              <a
-                href={project.releaseUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl text-cyan-700 dark:text-cyan-300 bg-cyan-50 dark:bg-cyan-500/10 hover:bg-cyan-100 dark:hover:bg-cyan-500/20 border border-cyan-200 dark:border-cyan-500/30 transition-all"
-              >
-                <span>Download v0.1.0</span>
-                <ExternalLink className="w-3.5 h-3.5" />
-              </a>
-            )}
             {project.dodoCheckoutUrl && (
               <a
                 href={project.dodoCheckoutUrl}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 shadow-md shadow-emerald-600/20 transition-all"
+                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-extrabold rounded-xl text-white bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 hover:from-emerald-400 hover:via-teal-400 hover:to-cyan-400 shadow-lg shadow-emerald-500/35 ring-1 ring-emerald-300/40 transition-all"
               >
-                <span>Pro License (Dodo Payments)</span>
+                <Zap className="w-3.5 h-3.5" />
+                <span>Buy Pro License ($1,999)</span>
+                <ExternalLink className="w-3.5 h-3.5" />
+              </a>
+            )}
+            {project.releaseUrl && (
+              <a
+                href={project.releaseUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1.5 px-4 py-2 text-xs font-bold rounded-xl text-slate-800 dark:text-cyan-300 bg-transparent hover:bg-slate-100 dark:hover:bg-cyan-500/10 border border-slate-300 dark:border-cyan-500/40 transition-all"
+              >
+                <span>GitHub Release ({project.version || 'v3.2.0'})</span>
                 <ExternalLink className="w-3.5 h-3.5" />
               </a>
             )}

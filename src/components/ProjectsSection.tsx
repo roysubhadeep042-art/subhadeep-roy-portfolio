@@ -30,7 +30,7 @@ export const ProjectsSection: React.FC = () => {
       : PROJECTS.filter((p) => p.category === selectedCategory);
 
   const dodoCheckoutUrl =
-    'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIZsmJfFNL?quantity=1';
+    'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIzmJfFNL';
 
   return (
     <section id="projects" className="py-20 sm:py-28 border-b border-slate-200 dark:border-slate-800/60 relative">
@@ -169,29 +169,30 @@ export const ProjectsSection: React.FC = () => {
                   <span>Inspect Architecture</span>
                 </button>
 
-                <div className="flex items-center gap-2">
-                  {project.releaseUrl && (
-                    <a
-                      href={project.releaseUrl}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-cyan-700 dark:text-cyan-300 bg-cyan-50 dark:bg-cyan-500/10 hover:bg-cyan-100 dark:hover:bg-cyan-500/20 border border-cyan-200 dark:border-cyan-500/30 transition-all"
-                      title="Download v0.1.0 release & source code"
-                    >
-                      <span>Download v0.1.0</span>
-                      <ExternalLink className="w-3 h-3" />
-                    </a>
-                  )}
-
+                <div className="flex flex-wrap items-center gap-2">
                   {project.dodoCheckoutUrl && (
                     <a
                       href={project.dodoCheckoutUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-white bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 shadow-sm shadow-emerald-600/30 transition-all"
-                      title="Get Pro License ($25) via Dodo Payments"
+                      className="inline-flex items-center gap-1.5 px-3.5 py-1.5 rounded-lg text-xs font-extrabold text-white bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 hover:from-emerald-400 hover:via-teal-400 hover:to-cyan-400 shadow-lg shadow-emerald-500/35 hover:shadow-emerald-400/50 ring-1 ring-emerald-300/40 transition-all"
+                      title="Buy Pro License ($1,999 Lifetime Pro License) via Dodo Payments"
                     >
-                      <span>Pro License ($25)</span>
+                      <Zap className="w-3.5 h-3.5" />
+                      <span>Buy Pro License ($1,999)</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
+                  )}
+
+                  {project.releaseUrl && (
+                    <a
+                      href={project.releaseUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg text-xs font-bold text-slate-800 dark:text-cyan-300 bg-transparent hover:bg-slate-100 dark:hover:bg-cyan-500/10 border border-slate-300 dark:border-cyan-500/40 transition-all"
+                      title="View TIYAN AI v3.2.0 Release on GitHub"
+                    >
+                      <span>GitHub Release (v3.2.0)</span>
                       <ExternalLink className="w-3 h-3" />
                     </a>
                   )}
@@ -253,7 +254,7 @@ export const ProjectsSection: React.FC = () => {
                     <span className="text-xs uppercase font-bold tracking-wider text-cyan-400 px-3 py-1 rounded-full bg-cyan-500/10 border border-cyan-500/20">
                       Open Source Core
                     </span>
-                    <span className="text-xs font-mono text-slate-400">v0.1.0</span>
+                    <span className="text-xs font-mono text-slate-400">v3.2.0</span>
                   </div>
 
                   <div>
@@ -271,40 +272,40 @@ export const ProjectsSection: React.FC = () => {
                   <div className="space-y-2.5 pt-4 border-t border-slate-800/80">
                     <div className="flex items-start gap-2.5 text-xs text-slate-300">
                       <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                      <span>Local Ollama + OmniRoute chat integration</span>
+                      <span>OmniRoute / Ollama / Groq Whisper core orchestration</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-300">
                       <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                      <span>Basic Windows desktop assistant interface</span>
+                      <span>Hybrid Humanoid Splash Screen &amp; Spectrum Jarvis HUD UI</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-300">
                       <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                      <span>Full open-source v0.1.0 installer via GitHub</span>
+                      <span>Full open-source v3.2.0 installer via GitHub Release</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-300">
                       <CheckCircle2 className="w-4 h-4 text-cyan-400 shrink-0 mt-0.5" />
-                      <span>Local SQLite chat history & SQLite logs</span>
+                      <span>Local SQLite chat history &amp; offline diagnostics</span>
                     </div>
                   </div>
                 </div>
 
                 <div className="pt-4 border-t border-slate-800/80">
                   <a
-                    href="https://github.com/roysubhadeep042-art/tiyan-ai/releases/tag/v0.1.0"
+                    href="https://github.com/roysubhadeep042-art/tiyan-ai/releases/tag/v3.2.0"
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-cyan-300 bg-cyan-500/10 hover:bg-cyan-500/20 border border-cyan-500/30 transition-all cursor-pointer"
+                    className="w-full flex items-center justify-center gap-2 px-4 py-2.5 rounded-xl text-xs font-bold text-cyan-300 bg-transparent hover:bg-cyan-500/10 border border-cyan-500/40 transition-all cursor-pointer"
                   >
-                    <span>Download v0.1.0 on GitHub</span>
+                    <span>GitHub Release (v3.2.0)</span>
                     <ExternalLink className="w-3.5 h-3.5" />
                   </a>
                 </div>
               </div>
 
-              {/* Tier 2: Pro License ($25.00 One-Time) */}
+              {/* Tier 2: Pro License ($1,999 Lifetime Pro License) */}
               <div className="flex flex-col justify-between rounded-2xl bg-gradient-to-b from-slate-900 via-slate-900 to-slate-950 border-2 border-emerald-500/50 p-6 sm:p-8 space-y-6 shadow-2xl relative">
                 <div className="absolute -top-3 right-6 px-3 py-1 rounded-full bg-emerald-600 text-white text-[10px] font-extrabold uppercase tracking-widest shadow-md">
-                  Most Popular • Lifetime Access
+                  Spectrum Jarvis HUD • v3.2.0
                 </div>
 
                 <div className="space-y-4">
@@ -313,17 +314,17 @@ export const ProjectsSection: React.FC = () => {
                       <Zap className="w-3 h-3" />
                       <span>Pro Edition</span>
                     </span>
-                    <span className="text-xs font-mono text-emerald-400 font-semibold">One-Time Pay</span>
+                    <span className="text-xs font-mono text-emerald-400 font-semibold">Lifetime Access</span>
                   </div>
 
                   <div>
                     <h4 className="text-xl sm:text-2xl font-extrabold text-white">Pro License</h4>
                     <div className="flex items-baseline gap-1.5 mt-2">
-                      <span className="text-3xl sm:text-4xl font-black text-white">$25.00</span>
-                      <span className="text-xs text-emerald-400 font-bold">One-Time Lifetime License</span>
+                      <span className="text-3xl sm:text-4xl font-black text-white">$1,999</span>
+                      <span className="text-xs text-emerald-400 font-bold">(Lifetime Pro License)</span>
                     </div>
                     <p className="text-xs text-slate-300 mt-2 leading-relaxed">
-                      Advanced automation, cross-drive file search, instant PDF extraction, and priority updates.
+                      Full Spectrum Jarvis Radial HUD, Windows 11 Global Hotkey Command HUD (Alt + Space), and enterprise-grade AI orchestration.
                     </p>
                   </div>
 
@@ -331,23 +332,23 @@ export const ProjectsSection: React.FC = () => {
                   <div className="space-y-2.5 pt-4 border-t border-slate-800">
                     <div className="flex items-start gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>Unlimited multi-provider AI routing & cloud failover</span>
+                      <span>Spectrum Jarvis Radial HUD Dashboard (telemetry gauges &amp; tri-band neural waveform)</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>Cross-drive Windows file search & instant PDF extraction</span>
+                      <span>Global Hotkey Floating Command HUD (Alt + Space) for Windows 11</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>Deterministic OS, Chrome & WhatsApp automation workflows</span>
+                      <span>Hybrid Humanoid Splash Screen &amp; OmniRoute / Ollama / Groq Whisper orchestration</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>Persistent SQLite vector & conversation memory</span>
+                      <span>Cross-drive Windows file search, instant PDF extraction &amp; deterministic OS workflows</span>
                     </div>
                     <div className="flex items-start gap-2.5 text-xs text-slate-200">
                       <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
-                      <span>Priority updates & direct developer support</span>
+                      <span>Lifetime Pro updates &amp; direct developer support</span>
                     </div>
                   </div>
                 </div>
@@ -357,14 +358,15 @@ export const ProjectsSection: React.FC = () => {
                     href={dodoCheckoutUrl}
                     target="_blank"
                     rel="noopener noreferrer"
-                    className="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-emerald-600 via-teal-600 to-emerald-700 hover:from-emerald-500 hover:to-teal-500 shadow-lg shadow-emerald-600/30 transition-all transform hover:-translate-y-0.5 cursor-pointer"
+                    className="w-full flex items-center justify-center gap-2 px-5 py-3 rounded-xl text-xs sm:text-sm font-extrabold text-white bg-gradient-to-r from-emerald-500 via-teal-500 to-cyan-500 hover:from-emerald-400 hover:via-teal-400 hover:to-cyan-400 shadow-lg shadow-emerald-500/40 hover:shadow-emerald-400/60 ring-1 ring-emerald-300/40 transition-all transform hover:-translate-y-0.5 cursor-pointer"
                   >
-                    <span>Get Pro License — $25.00</span>
+                    <Zap className="w-4 h-4" />
+                    <span>Buy Pro License ($1,999)</span>
                     <ExternalLink className="w-4 h-4" />
                   </a>
 
                   <p className="text-[11px] text-slate-400 text-center leading-relaxed">
-                    Secure global checkout & license delivery powered by <strong className="text-slate-200">Dodo Payments</strong> · 7-day refund guarantee for unsupported Windows 11 environments.
+                    Secure global checkout &amp; $1,999 (Lifetime Pro License) delivery powered by <strong className="text-slate-200">Dodo Payments</strong> · 7-day refund guarantee for unsupported Windows 11 environments.
                   </p>
                 </div>
               </div>

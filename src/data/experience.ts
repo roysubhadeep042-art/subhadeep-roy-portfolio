@@ -14,7 +14,7 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Engineered and iterated complex prompts to optimize LLM responses for accuracy, coherence, and contextual relevance across diverse domains.',
       'Evaluated AI-generated outputs for hallucination, bias, and logical inconsistencies, strengthening quality assurance and RLHF alignment.',
       'Conducted rigorous fact-checking and multi-model response comparisons to eliminate factual errors in production content.',
-      'Architected TIYAN AI (v0.1.0), an offline-first Windows desktop AI companion orchestrating local Ollama models with automated cloud failover and native speech recognition.',
+      'Architected TIYAN AI (v3.2.0 Spectrum Jarvis HUD), a Windows 11 desktop AI companion featuring a Global Hotkey Floating Command HUD (Alt + Space), Hybrid Humanoid Splash Screen, and OmniRoute / Ollama / Groq Whisper orchestration.',
     ],
     highlightKeywords: ['Prompt Engineering', 'RLHF Alignment', 'Hallucination QA', 'AshuAITosh', 'TIYAN AI'],
   },
