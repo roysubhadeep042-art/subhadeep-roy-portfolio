@@ -30,7 +30,7 @@ export const ProjectsSection: React.FC = () => {
       : PROJECTS.filter((p) => p.category === selectedCategory);
 
   const dodoCheckoutUrl =
-    'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIzmJfFNL';
+    'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIZsmJfFNL?quantity=1';
 
   return (
     <section id="projects" className="py-20 sm:py-28 border-b border-slate-200 dark:border-slate-800/60 relative">
@@ -54,11 +54,10 @@ export const ProjectsSection: React.FC = () => {
               <button
                 key={cat}
                 onClick={() => setSelectedCategory(cat)}
-                className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${
-                  selectedCategory === cat
+                className={`px-4 py-1.5 rounded-full text-xs font-bold transition-all cursor-pointer ${selectedCategory === cat
                     ? 'bg-cyan-600 dark:bg-cyan-500 text-white shadow-md shadow-cyan-600/30'
                     : 'bg-white dark:bg-slate-900/60 text-slate-700 dark:text-slate-400 hover:text-slate-950 dark:hover:text-slate-200 border border-slate-300 dark:border-slate-800 shadow-sm'
-                }`}
+                  }`}
               >
                 {cat}
               </button>

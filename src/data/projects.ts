@@ -28,7 +28,7 @@ export const PROJECTS: Project[] = [
     isDesktop: true,
     githubUrl: 'https://github.com/roysubhadeep042-art/tiyan-ai',
     releaseUrl: 'https://github.com/roysubhadeep042-art/tiyan-ai/releases/tag/v3.2.0',
-    dodoCheckoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIzmJfFNL',
+    dodoCheckoutUrl: 'https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIZsmJfFNL?quantity=1',
     architectureDetails: {
       coreFlow: [
         'Hybrid Humanoid Splash Screen initializes desktop subsystems and binds the Global Hotkey Floating Command HUD (Alt + Space) across Windows 11.',

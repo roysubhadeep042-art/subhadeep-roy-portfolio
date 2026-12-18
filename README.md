@@ -44,7 +44,7 @@ This portfolio is engineered with defense-in-depth principles:
 ### 1. TIYAN AI — Spectrum Jarvis HUD Desktop Companion (`v3.2.0`)
 - **Category:** `Desktop AI & Local LLMs`
 - **GitHub Repository & Releases:** [github.com/roysubhadeep042-art/tiyan-ai](https://github.com/roysubhadeep042-art/tiyan-ai) | [GitHub Release (v3.2.0)](https://github.com/roysubhadeep042-art/tiyan-ai/releases/tag/v3.2.0)
-- **Pro License Checkout:** [Buy Pro License ($1,999 — Lifetime Pro License) via Dodo Payments](https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIzmJfFNL)
+- **Pro License Checkout:** [Buy Pro License ($1,999 — Lifetime Pro License) via Dodo Payments](https://checkout.dodopayments.com/buy/pdt_0NsdQshlK53MIZsmJfFNL?quantity=1)
 - **Stack:** Electron, React, TypeScript, Tailwind CSS, OmniRoute / Ollama, Groq Whisper, SQLite, Dodo Payments.
 - **Highlights:** Spectrum Jarvis Radial HUD Dashboard (multi-spectrum telemetry gauges & tri-band neural waveform); Global Hotkey Floating Command HUD (`Alt + Space`) for Windows 11; Hybrid Humanoid Splash Screen & unified OmniRoute / Ollama / Groq Whisper orchestration; cross-drive Windows file search, instant PDF extraction, persistent SQLite memory, and deterministic OS automation. Developed by শুভদীপ রায় (Subhadeep Roy).
 
